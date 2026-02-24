@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Dashboard</title>
+  <link href="src/output.css" rel="stylesheet">
+</head>
+<body class="bg-[#0f172a] text-white ">
+
+<div class="flex">
+
+  <!-- Sidebar -->
+  <div class="w-60 bg-[#111827] p-5 space-y-6">
+    <h1 class="text-xl font-bold text-green-400">HMS</h1>
+    <ul class="space-y-3 text-gray-300">
+      <li>Analytics</li>
+      <li>Hostels</li>
+      <li>Students</li>
+      <li>Complaints</li>
+      <li>Stock</li>
+      <li>Users</li>
+      <li>Meals</li>
+    </ul>
+  </div>
+
+  <!-- Main content -->
+  <div class="flex-1 p-6">
+
+    <!-- Navbar -->
+    <div class="flex justify-between items-center mb-4">
+      <div class="flex gap-6 text-gray-300">
+        <p class="text-green-400">Dashboard</p>
+        <p>Hostels</p>
+        <p>Students</p>
+        <p>Attendance</p>
+      </div>
+      <div class="flex gap-4">
+        <div class="w-8 h-8 bg-gray-600 rounded-full"></div>
+        <div class="w-8 h-8 bg-gray-600 rounded-full"></div>
+      </div>
+    </div>
+
+    <!-- Search + Total Hostels + Add Hostel -->
+    <div class="flex items-center mb-6">
+      <input type="text" placeholder="Search hostels..."
+        class="flex-1 bg-[#111827] p-2 rounded-lg border outline-none mr-4">
+    </div>
+    <div class="flex items-center gap-6 mb-6">
+      <h2 class="text-lg font-semibold">Total Hostels</h2>
+      <button class="border border-green-400 px-3 py-2 rounded-lg text-green-400">
+        + Add Hostel
+      </button>
+    </div>
+
+    <!-- MAIN BIG CARD -->
+    <div class="bg-[#1f2937] p-6 rounded-lg mt-10 flex gap-6">
+
+      <!-- 1️⃣ Hostel 1 info -->
+      <div class="flex-1 space-y-4">
+        <h3 class="font-semibold text-lg">Hostel 1</h3>
+        <p class="text-gray-400">Location of it</p>
+        <p class="text-gray-400">Capacity in all</p>
+        <p class="text-gray-400">Occupied well</p>
+
+        <!-- Big Circle -->
+        <div class="relative w-40 h-40 flex items-center justify-center my-4">
+          <div class="absolute w-40 h-40 rounded-full border-[14px] border-gray-700"></div>
+          <div class="absolute w-40 h-40 rounded-full border-[14px] border-green-400 border-b-transparent border-l-transparent rotate-45"></div>
+          <span class="text-xl font-bold">50%</span>
+        </div>
+
+        <button class="bg-green-300 px-6 py-1 rounded-lg mt-2">Add Room</button>
+      </div>
+
+      <!-- 2️⃣ 9 Small Boxes (3x3) -->
+      <div class="grid grid-cols-3 gap-4 flex-shrink-0">
+        <!-- Top row -->
+        <div class="bg-[#111827] p-4 rounded-lg text-center"><div class="bg-pink-500 rounded-full w-6 h-6 mx-auto mb-1"></div> 423</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center"><div class="bg-green-500 rounded-full w-6 h-6 mx-auto mb-1"></div> 2</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center"><div class="bg-red-500 rounded-full w-6 h-6 mx-auto mb-1"></div> 3</div>
+
+        <!-- Middle row -->
+        <div class="bg-[#111827] p-4 rounded-lg text-center">Total Rooms 433</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center">Occupied 543</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center">Rooms 46</div>
+
+        <!-- Bottom row -->
+        <div class="bg-[#111827] p-4 rounded-lg col-span-3 h-12"></div>
+      </div>
+
+      <!-- 3️⃣ Collection Card -->
+      <div class="bg-[#111827] p-4 rounded-lg flex flex-col items-center gap-4">
+        <h4 class="font-semibold text-lg">Collection</h4>
+
+        <!-- Triple-color circle -->
+        <div class="relative w-24 h-24 flex items-center justify-center">
+          <div class="absolute w-24 h-24 rounded-full border-[10px] border-green-400 border-r-pink-500 border-b-yellow-400"></div>
+          <span class="text-white font-bold">25%</span>
+        </div>
+      </div>
+
+      <!-- 4️⃣ Furniture sidebar -->
+      <div class="bg-[#111827] w-24 p-4 rounded-lg flex flex-col gap-2 items-center">
+        <h5 class="text-sm font-semibold">Furniture</h5>
+        <div class="" >hostels</div>
+        <div class=" ">rooms</div>
+        <div class="">center</div>
+      </div>
+
+    </div> <!-- END MAIN BIG CARD -->
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+   
+
+    <!-- MAIN BIG CARD -->
+    <div class="bg-[#1f2937] p-6  ml-65 rounded-lg mt-10 flex gap-6">
+
+      <!-- 1️⃣ Hostel 1 info -->
+      <div class="flex-1 space-y-4">
+        <h3 class="font-semibold text-lg">Hostel 1</h3>
+        <p class="text-gray-400">Location of it</p>
+        <p class="text-gray-400">Capacity in all</p>
+        <p class="text-gray-400">Occupied well</p>
+
+        <!-- Big Circle -->
+        <div class="relative w-40 h-40 flex items-center justify-center my-4">
+          <div class="absolute w-40 h-40 rounded-full border-[14px] border-gray-700"></div>
+          <div class="absolute w-40 h-40 rounded-full border-[14px] border-green-400 border-b-transparent border-l-transparent rotate-45"></div>
+          <span class="text-xl font-bold">50%</span>
+        </div>
+
+        <button class="bg-green-300 px-6 py-1 rounded-lg mt-2">Add Room</button>
+      </div>
+
+      <!-- 2️⃣ 9 Small Boxes (3x3) -->
+      <div class="grid grid-cols-3 gap-4 flex-shrink-0">
+        <!-- Top row -->
+        <div class="bg-[#111827] p-4 rounded-lg text-center"><div class="bg-pink-500 rounded-full w-6 h-6 mx-auto mb-1"></div> 423</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center"><div class="bg-green-500 rounded-full w-6 h-6 mx-auto mb-1"></div> 2</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center"><div class="bg-red-500 rounded-full w-6 h-6 mx-auto mb-1"></div> 3</div>
+
+        <!-- Middle row -->
+        <div class="bg-[#111827] p-4 rounded-lg text-center">Total Rooms 433</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center">Occupied 543</div>
+        <div class="bg-[#111827] p-4 rounded-lg text-center">Rooms 46</div>
+
+        <!-- Bottom row -->
+        <div class="bg-[#111827] p-4 rounded-lg col-span-3 h-12"></div>
+      </div>
+
+      <!-- 3️⃣ Collection Card -->
+      <div class="bg-[#111827] p-4 rounded-lg flex flex-col items-center gap-4">
+        <h4 class="font-semibold text-lg">Collection</h4>
+
+        <!-- Triple-color circle -->
+        <div class="relative w-24 h-24 flex items-center justify-center">
+          <div class="absolute w-24 h-24 rounded-full border-[10px] border-green-400 border-r-pink-500 border-b-yellow-400"></div>
+          <span class="text-white font-bold">25%</span>
+        </div>
+      </div>
+
+      <!-- 4️⃣ Furniture sidebar -->
+      <div class="bg-[#111827] w-24 p-4 rounded-lg flex flex-col gap-2 items-center">
+        <h5 class="text-sm font-semibold">Furniture</h5>
+        <div class="" >hostels</div>
+        <div class=" ">rooms</div>
+        <div class="">center</div>
+      </div>
+
+    </div> <!-- END MAIN BIG CARD -->
+
+  </div>
+</div>
+
+</body>
+</html>

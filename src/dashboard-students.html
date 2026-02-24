@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HMS Dashboard</title>
+ <link href="src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#111827] text-white font-sans">
+
+<div class="max-w-7xl mx-auto flex h-screen">
+  <!-- Sidebar -->
+  <div class="w-60 bg-[#1f2937] p-5 space-y-6">
+    <h1 class="text-xl font-bold text-green-400">● HMS</h1>
+
+    <div class="space-y-3 text-gray-300">
+      <p>Analytics</p>
+      <p><a href="/src/hostels.html">Hostels</a></p>
+      <p>Complaints</p>
+      <p>Stock</p>
+      <p>Users</p>
+      <p>Meals</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="flex-1 p-6 overflow-y-auto">
+
+    <!-- Top Navbar -->
+    <div class="flex justify-between items-center mb-6">
+      <div class="flex gap-6 text-gray-300">
+        <p class="text-green-400">Dashboard</p>
+        <p>Rooms</p>
+        <p>Attendance</p>
+        <p>Accounts</p>
+        <p>Maintenance</p>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="w-8 h-8 bg-gray-600 rounded-full"></div>
+        <div class="w-8 h-8 bg-gray-600 rounded-full"></div>
+      </div>
+    </div>
+    <!-- Top Section: 4 Cards + Buttons on the Right -->
+<div class="flex justify-between items-start gap-6 mb-6">
+
+  <!-- LEFT: 4 Cards in 2x2 Grid -->
+  <div class="grid grid-cols-4 gap-4 w-[400px]">
+
+    <div class="bg-[#1f2937] p-4 rounded-lg">
+      <p>Total Students</p>
+      <h2 class="text-2xl font-bold">3569</h2>
+    </div>
+
+    <div class="bg-[#1f2937] p-4 rounded-lg">
+      <p>In Hostel</p>
+      <h2 class="text-2xl font-bold text-green-400">1569</h2>
+    </div>
+        <div class="bg-[#1f2937] p-4 rounded-lg">
+      <p>In Hostel</p>
+      <h2 class="text-2xl font-bold text-green-400">1569</h2>
+    </div>
+
+        <div class="bg-[#1f2937] p-4  w-50  rounded-lg">
+      <p>In Hostel</p>
+      <h2 class="text-2xl font-bold text-green-400">1569</h2>
+    </div>
+
+
+    <div class="bg-[#1f2937] p-4 rounded-lg">
+      <p>Outside Hostel</p>
+      <h2 class="text-2xl font-bold">2500</h2>
+    </div>
+    
+
+    <div class="bg-[#1f2937] p-4 rounded-lg">
+      <p>Fees Defaulters</p>
+      <h2 class="text-2xl font-bold text-yellow-400">150</h2>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Add & Remove Student Buttons -->
+  <div class="flex flex-col gap-4">
+    <button class="border border-green-400 px-10 py-2 rounded-lg text-green-400">
+      + Add Student
+    </button>
+
+    <button class="border border-red-500 px-4 py-2 rounded-lg text-red-500">
+      Remove Student
+    </button>
+  </div>
+
+</div>
+
+    <!-- Bottom 3 Cards -->
+    <div class="grid grid-cols-3 gap-6 mt-10">
+
+      <!-- Students Card -->
+      <div class="bg-[#1f2937] p-5 rounded-lg">
+        <h1 class="text-lg font-semibold mb-4">Students</h1>
+
+        <div class="flex gap-2 mb-4">
+          <input type="text" placeholder="Search..."
+            class="flex-1 bg-[#111827] p-2 rounded-lg outline-none">
+          <button class="bg-gray-700 px-3 rounded-lg">Filter</button>
+        </div>
+
+        <div class="space-y-3">
+          <!-- 8 Students -->
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+          <div class="flex justify-between items-center bg-[#111827] p-2 rounded-lg">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+              <p>Abhinav Srivastva</p>
+            </div>
+            👁
+          </div>
+          <!-- duplicate 7 times -->
+        </div>
+      </div>
+
+      <!-- Defaulters Card -->
+      <div class="bg-[#1f2937] p-5 rounded-lg">
+        <h1 class="text-lg font-semibold mb-4">Defaulters Students</h1>
+
+        <div class="flex gap-2 mb-4">
+          <input type="text" placeholder="Search..."
+            class="flex-1 bg-[#111827] p-2 rounded-lg outline-none">
+          <button class="bg-green-300 px-3 rounded-lg">Filter</button>
+        </div>
+
+        <div class="bg-[#111827] p-3 rounded-lg mb-4">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <p>Abhinav Srivastva</p>
+          </div>
+          <p class="text-sm text-gray-400 mb-2">
+            Broke 4 Test Tubes in Hostel Mess
+          </p>
+
+          <div class="flex justify-between text-sm mb-2">
+            <p>Fine: ₹1,500</p>
+            <p>12 Nov 2022</p>
+          </div>
+
+          <div class="flex gap-2">
+            <button class="border border-red-500 px-2 py-1 rounded text-red-400 text-sm">
+              Remove Defaulter
+            </button>
+            <button class="border border-green-400 px-2 py-1 rounded text-green-400 text-sm">
+              Send Payment Link
+            </button>
+          </div>
+                  <div class="bg-[#111827] p-3 rounded-lg mb-4">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <p>Abhinav Srivastva</p>
+          </div>
+          <p class="text-sm text-gray-400 mb-2">
+            Broke 4 Test Tubes in Hostel Mess
+          </p>
+
+          <div class="flex justify-between text-sm mb-2">
+            <p>Fine: ₹1,500</p>
+            <p>12 Nov 2022</p>
+          </div>
+
+          <div class="flex gap-2">
+            <button class="border border-red-500 px-2 py-1 rounded text-red-400 text-sm">
+              Remove Defaulter
+            </button>
+            <button class="border border-green-400 px-2 py-1 rounded text-green-400 text-sm">
+              Send Payment Link
+            </button>
+          </div>
+        </div>
+        </div>
+
+        <!-- duplicate one more block if needed -->
+
+      </div>
+
+      <!-- Student Update Card -->
+      <div class="bg-[#1f2937] p-5 rounded-lg">
+        <h1 class="text-lg font-semibold mb-4">Student Update</h1>
+
+        <div class="space-y-3">
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 bg-[#111827] p-2 rounded-lg">
+            <div class="w-8 h-8 bg-gray-500 rounded-full"></div>
+            <div>
+              <p>Ramakant Sharma</p>
+              <p class="text-xs text-gray-400">12:30</p>
+            </div>
+          </div>
+          <!-- duplicate 6 more times -->
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

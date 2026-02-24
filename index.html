@@ -1,0 +1,313 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#0f172a] text-white">
+
+<div class="flex min-h-screen">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-[#111827] p-6">
+    <h2 class="text-xl font-bold text-green-400 mb-10">HMS</h2>
+
+    <nav class="space-y-4 text-gray-300">
+      <div class="bg-[#1f2937] p-3 rounded-lg">📊 Analytics</div>
+      <div class="hover:bg-[#1f2937] p-3 rounded-lg">🎓 Students</div>
+      <div class="hover:bg-[#1f2937] p-3 rounded-lg">⚠ Complaints</div>
+      <div class="hover:bg-[#1f2937] p-3 rounded-lg">📦 Stock</div>
+      <div class="hover:bg-[#1f2937] p-3 rounded-lg">👥 Users</div>
+      <div class="hover:bg-[#1f2937] p-3 rounded-lg">🍽 Meals</div>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-8">
+
+    <!-- Top Nav -->
+    <div class="flex justify-between items-center mb-8">
+      <div class="flex space-x-6 text-gray-400">
+        <span class="text-green-400 font-semibold">Dashboard</span>
+        <span><a href="/src/rooms.html">Rooms</a></span>
+        <span>Attendance</span>
+        <span>Accounts</span>
+        <span>Maintenance</span>
+      </div>
+
+      <div class="flex space-x-4">
+        <span>🔔</span>
+        <span>👤</span>
+      </div>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="grid grid-cols-3 gap-6">
+
+      <!-- Left Big Section -->
+      <div class="col-span-2 space-y-6">
+
+<!-- Occupancy -->
+<div class="bg-[#1e293b] p-6 rounded-xl">
+  <h3 class="mb-6 font-semibold">Occupancy</h3>
+
+  <div class="grid grid-cols-3 gap-6">
+
+    <!-- Hostel 1 (TOP LEFT - 50%) -->
+    <div class="bg-[#111827] p-6 rounded-xl text-center">
+      <p class="mb-4 text-sm text-gray-400">Hostel 1</p>
+
+      <div class="relative w-24 h-24 mx-auto">
+        <div class="w-full h-full rounded-full 
+            bg-[conic-gradient(#4ade80_90%,#0f172a_2%)] 
+            flex items-center justify-center">
+
+          <div class="w-16 h-16 bg-[#111827] rounded-full 
+              flex items-center justify-center font-bold">
+            50%
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Hostel 2 (75%) -->
+    <div class="bg-[#111827] p-6 rounded-xl text-center">
+      <p class="mb-4 text-sm text-gray-400">Hostel 2</p>
+
+      <div class="relative w-24 h-24 mx-auto">
+        <div class="w-full h-full rounded-full 
+            bg-[conic-gradient(#facc15_75%,#0f172a_0%)] 
+            flex items-center justify-center">
+
+          <div class="w-16 h-16 bg-[#111827] rounded-full 
+              flex items-center justify-center font-bold">
+            75%
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Hostel 3 (95%) -->
+    <div class="bg-[#111827] p-6 rounded-xl text-center">
+      <p class="mb-4 text-sm text-gray-400">Hostel 3</p>
+
+      <div class="relative w-24 h-24 mx-auto">
+        <div class="w-full h-full rounded-full 
+            bg-[conic-gradient(#f472b6_95%,#0f172a_0%)] 
+            flex items-center justify-center">
+
+          <div class="w-16 h-16 bg-[#111827] rounded-full 
+              flex items-center justify-center font-bold">
+            95%
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- Fees Collection -->
+<div class="bg-[#1e293b] p-6 rounded-xl">
+  <h3 class="mb-6 font-semibold">Fees Collection</h3>
+
+  <div class="flex gap-8">
+
+    <!-- LEFT: 3 Color Circle -->
+    <div class="flex items-center justify-center">
+
+      <div class="relative w-32 h-32">
+
+        <!-- Donut -->
+        <div class="w-full h-full rounded-full
+          bg-[conic-gradient(#4ade80_0%_50%,#facc15_50%_75%,#f472b6_75%_100%)]
+            flex items-center justify-center">
+
+          <!-- Inner circle -->
+          <div class="w-20 h-20 bg-[#111827] rounded-full
+              flex items-center justify-center
+              font-bold text-lg">
+            50%
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Stats -->
+    <div class="grid grid-cols-2 gap-6 text-sm flex-1">
+
+      <div class="bg-[#111827] p-4 rounded-lg">
+        <p class="text-gray-400">Expected</p>
+        <p class="text-lg font-bold">₦52,00,000</p>
+      </div>
+
+      <div class="bg-[#111827] p-4 rounded-lg">
+        <p class="text-gray-400">Remaining</p>
+        <p class="text-lg font-bold text-yellow-400">₦15,60,000</p>
+      </div>
+
+      <div class="bg-[#111827] p-4 rounded-lg">
+        <p class="text-gray-400">Collected</p>
+        <p class="text-lg font-bold text-green-400">₦26,00,000</p>
+      </div>
+
+      <div class="bg-[#111827] p-4 rounded-lg">
+        <p class="text-gray-400">Overdue</p>
+        <p class="text-lg font-bold text-pink-400">₦10,40,000</p>
+      </div>
+
+    </div>
+
+  </div>
+</div> 
+
+
+
+
+<div class="mb-6">
+
+  <!-- Heading -->
+  <h3 class="text-lg font-semibold text-white mb-4">Complaints</h3>
+
+  <div class="flex items-start gap-4">
+
+    <!-- Left Decorative Box -->
+    <div class="flex  w-40 h-23 rounded overflow-hidden">
+      <div class="w-1/2  bg-green-400"></div>
+      <div class="w-1/2  bg-yellow-400"></div>
+    </div>
+
+    <!-- Right: 3 Horizontal Cards -->
+    <div class="grid grid-cols-3 gap-6 flex-1">
+
+      <!-- Total -->
+      <div class="bg-[#111827] p-4 rounded-lg text-center">
+        <p class="text-gray-400 text-sm">Total</p>
+        <p class="text-lg font-bold">158</p>
+      </div>
+
+      <!-- Resolved -->
+      <div class="bg-[#111827] p-4 rounded-lg text-center">
+        <p class="text-gray-400 text-sm">Resolved</p>
+        <p class="text-lg font-bold text-green-400">96</p>
+      </div>
+
+      <!-- Open -->
+      <div class="bg-[#111827] p-4 rounded-lg text-center">
+        <p class="text-gray-400 text-sm">Open</p>
+        <p class="text-lg font-bold text-yellow-400">62</p>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+      </div>
+
+
+
+
+
+      
+      <!-- Right Panel -->
+      <div class="space-y-6">
+
+        <!-- Student Updates -->
+        <div class="bg-[#1e293b] p-6 rounded-xl">
+          <h3 class="mb-6 font-semibold">Student Update</h3>
+
+          <div class="space-y-4">
+            <div class="flex items-center justify-between bg-[#111827] p-3 rounded-lg">
+              <div class="flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40" class="rounded-full">
+                <div>
+                  <p class="text-sm">Ramakant Sharma</p>
+                  <p class="text-xs text-gray-400">12:30</p>
+                </div>
+              </div>
+            </div>
+
+
+
+                        <div class="flex items-center justify-between bg-[#111827] p-3 rounded-lg">
+              <div class="flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40" class="rounded-full">
+                <div>
+                  <p class="text-sm">Ramakant Sharma</p>
+                  <p class="text-xs text-gray-400">12:30</p>
+                </div>
+              </div>
+            </div>
+
+
+
+                        <div class="flex items-center justify-between bg-[#111827] p-3 rounded-lg">
+              <div class="flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40" class="rounded-full">
+                <div>
+                  <p class="text-sm">Ramakant Sharma</p>
+                  <p class="text-xs text-gray-400">12:30</p>
+                </div>
+              </div>
+            </div>
+
+
+
+
+                        <div class="flex items-center justify-between bg-[#111827] p-3 rounded-lg">
+              <div class="flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40" class="rounded-full">
+                <div>
+                  <p class="text-sm">Ramakant Sharma</p>
+                  <p class="text-xs text-gray-400">12:30</p>
+                </div>
+              </div>
+            </div>
+
+
+
+            
+
+            <div class="flex items-center justify-between bg-[#111827] p-3 rounded-lg">
+              <div class="flex items-center space-x-3">
+                <img src="https://i.pravatar.cc/40" class="rounded-full">
+                <div>
+                  <p class="text-sm">Ramakant Sharma</p>
+                  <p class="text-xs text-gray-400">12:30</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emergency -->
+        <div class="bg-[#1e293b] p-6 rounded-xl text-center">
+            <img src="assets/header/Ellipse 30.png" alt="" class="ml-20">
+          <p class="text-gray-400 text-sm mb-4">
+            Press only in Case of Emergency
+          </p>
+
+          <button class="bg-red-600 hover:bg-red-700 w-full py-3 rounded-lg font-semibold">
+            EMERGENCY
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+</div>
+
+
+</body>
+</html>
